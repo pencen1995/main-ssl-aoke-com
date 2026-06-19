@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>aoke · 简明知识入口</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #fcfcfc;
+      font-family: -apple-system, "PingFang SC", "Noto Sans SC", system-ui, sans-serif;
+      color: #1e293b;
+      line-height: 1.7;
+      padding: 2.4rem 1.2rem;
+    }
+
+    .page {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    /* 标题层级 */
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      color: #0f172a;
+      margin-bottom: 0.25rem;
+      line-height: 1.2;
+    }
+
+    .subhead {
+      font-size: 1rem;
+      color: #475569;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 1.6rem;
+      margin-bottom: 2.2rem;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      font-weight: 500;
+      color: #0f172a;
+      margin-top: 2.5rem;
+      margin-bottom: 0.75rem;
+      letter-spacing: -0.01em;
+    }
+
+    h3 {
+      font-size: 1rem;
+      font-weight: 500;
+      color: #334155;
+      margin-top: 1.6rem;
+      margin-bottom: 0.4rem;
+    }
+
+    p {
+      margin-bottom: 1.2rem;
+      color: #334155;
+    }
+
+    a {
+      color: #2563eb;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(37, 99, 235, 0.2);
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    a:hover {
+      border-bottom-color: #2563eb;
+      background: #eff6ff;
+    }
+
+    /* 卡片 / 区块分隔 */
+    .guide-card {
+      background: #ffffff;
+      border: 1px solid #e9edf2;
+      border-radius: 14px;
+      padding: 1.6rem 1.8rem;
+      margin: 1.8rem 0;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+    }
+
+    .info-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      margin: 1rem 0 0.4rem;
+    }
+
+    .info-item {
+      flex: 1 1 160px;
+      background: #f8fafc;
+      border-radius: 10px;
+      padding: 0.9rem 1rem;
+      border: 1px solid #eef2f6;
+    }
+
+    .info-item strong {
+      display: block;
+      font-weight: 500;
+      font-size: 0.85rem;
+      color: #1e293b;
+      margin-bottom: 0.2rem;
+    }
+
+    .info-item span {
+      font-size: 0.9rem;
+      color: #475569;
+    }
+
+    .notice-box {
+      background: #f1f5f9;
+      border-left: 4px solid #2563eb;
+      border-radius: 0 10px 10px 0;
+      padding: 1rem 1.4rem;
+      margin: 1.4rem 0;
+      font-size: 0.95rem;
+    }
+
+    .faq-summary {
+      margin-top: 2rem;
+      padding-top: 1.2rem;
+      border-top: 1px solid #e2e8f0;
+    }
+
+    .faq-summary details {
+      margin-bottom: 0.8rem;
+    }
+
+    .faq-summary summary {
+      font-weight: 500;
+      cursor: pointer;
+      color: #1e293b;
+      padding: 0.3rem 0;
+    }
+
+    .faq-summary summary::-webkit-details-marker {
+      color: #64748b;
+    }
+
+    .faq-summary p {
+      margin-left: 1.2rem;
+      margin-top: 0.3rem;
+      font-size: 0.95rem;
+      color: #475569;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid #e2e8f0;
+      margin: 2rem 0;
+    }
+
+    .footer-note {
+      font-size: 0.85rem;
+      color: #64748b;
+      text-align: left;
+      margin-top: 2.6rem;
+    }
+
+    @media (max-width: 480px) {
+      body {
+        padding: 1.6rem 1rem;
+      }
+      h1 {
+        font-size: 1.8rem;
+      }
+      .guide-card {
+        padding: 1.2rem 1.2rem;
+      }
+      .info-item {
+        flex: 1 1 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <h1>aoke · 简明知识入口</h1>
+  <div class="subhead">面向使用者的基础指南 · 访问提示与相关信息</div>
+
+  <p>
+    当你初次接触 <a href="https://main-ssl-aoke.com">aoke</a> 时，了解其基本访问逻辑和资源分布，有助于更顺畅地使用对应服务。以下内容围绕常见疑问、可用资源与操作提醒展开，不预设技术背景，只提供必要的事实说明。
+  </p>
+
+  <!-- 目录感布局：三个区域卡片 -->
+  <div class="guide-card">
+    <h2>📖 说明区 · 服务范围</h2>
+    <p><a href="https://main-ssl-aoke.com">aoke</a> 所提供的功能主要面向基于 Web 的工具与信息整合。当前平台支持以下基础能力：</p>
+    <div class="info-grid">
+      <div class="info-item">
+        <strong>资源索引</strong>
+        <span>公开文档与常用入口</span>
+      </div>
+      <div class="info-item">
+        <strong>状态参考</strong>
+        <span>服务可用性概览</span>
+      </div>
+      <div class="info-item">
+        <strong>配置指引</strong>
+        <span>基础参数与调试建议</span>
+      </div>
+    </div>
+    <p style="margin-top:0.8rem;">
+      上述内容均可在主站对应板块找到更详细的描述，建议优先阅读相关说明再执行操作。
+    </p>
+  </div>
+
+  <div class="guide-card">
+    <h2>⚠️ 提示区 · 访问与使用提醒</h2>
+    <p>为保证连接稳定与数据准确性，请注意以下几点：</p>
+    <ul style="padding-left: 1.4rem; margin-bottom: 0.8rem; color: #334155;">
+      <li>确认你所使用的网络环境能够正常解析域名 <code>main-ssl-aoke.com</code>。</li>
+      <li>部分功能依赖 HTTPS 加密通道，请确保浏览器版本支持 TLS 1.2 或以上。</li>
+      <li>若页面加载异常，可尝试清除缓存或更换 DNS 后再试。</li>
+    </ul>
+    <div class="notice-box">
+      <strong>简明提醒：</strong> 任何需要提交个人敏感信息的页面都应先核对域名。如有疑问请暂缓操作。
+    </div>
+    <p>以上提示并非穷举，实际使用时请结合具体界面判断。</p>
+  </div>
+
+  <div class="guide-card">
+    <h2>🔗 相关信息区</h2>
+    <p>下列信息基于当前公开资料整理，可能与实际版本存在细微差异，请以 <a href="https://main-ssl-aoke.com">aoke</a> 页面显示为准。</p>
+    <div class="info-grid">
+      <div class="info-item">
+        <strong>更新频率</strong>
+        <span>不定期迭代</span>
+      </div>
+      <div class="info-item">
+        <strong>接口方式</strong>
+        <span>标准 REST / WebSocket</span>
+      </div>
+      <div class="info-item">
+        <strong>文档语言</strong>
+        <span>中文为主</span>
+      </div>
+    </div>
+    <p>若需要查阅历史变更记录或技术参数，可尝试在站内搜索相关关键词。</p>
+  </div>
+
+  <!-- FAQ 摘要（简洁版） -->
+  <div class="faq-summary">
+    <h2>❓ FAQ 摘要</h2>
+    <details>
+      <summary>我是否需要注册账户才能使用？</summary>
+      <p>部分基础信息页面无需登录即可浏览；涉及个性化设置或数据持久化的功能可能需要注册。具体以页面提示为准。</p>
+    </details>
+    <details>
+      <summary>遇到加载缓慢或连接失败怎么办？</summary>
+      <p>建议先检查本地网络，再确认域名解析是否正确。若持续异常，可稍后重试或参考站点公告。</p>
+    </details>
+    <details>
+      <summary>是否有离线文档或替代入口？</summary>
+      <p>当前仅提供在线版本，未发布离线包。请始终使用主域名 <a href="https://main-ssl-aoke.com">aoke</a> 获取最新内容。</p>
+    </details>
+  </div>
+
+  <hr>
+
+  <p style="margin-top: 0.2rem;">
+    本页作为知识入口，目的是帮助使用者快速建立对 <a href="https://main-ssl-aoke.com">aoke</a> 的基础认知。所有信息均来自公开可查的来源，不构成任何形式的承诺或保证。
+  </p>
+
+  <div class="footer-note">
+    简明知识入口 · 版本参考 2025
+  </div>
+
+</div>
+</body>
+</html>

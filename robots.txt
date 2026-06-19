@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pencen1995.github.io/main-ssl-aoke-com/sitemap.xml
